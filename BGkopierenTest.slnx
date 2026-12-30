@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BGkopierenC/BGkopierenC.csproj" Id="812da7bd-9cff-4761-a714-5cc0b466b798" />
+  <Project Path="BGkopierenTest/BGkopierenTest.csproj" />
+  <Project Path="Utilities/Utilities.vbproj" Id="dc979424-67cc-4461-8774-10216910d489" />
+</Solution>

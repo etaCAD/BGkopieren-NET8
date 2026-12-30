@@ -1,0 +1,124 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Resources\Achtung.png" />
+    <None Remove="Resources\Baugruppe.png" />
+    <None Remove="Resources\Bauteil.png" />
+    <None Remove="Resources\BGkopieren.ico" />
+    <None Remove="Resources\Bibliothek.png" />
+    <None Remove="Resources\Blech.png" />
+    <None Remove="Resources\CCTeil.png" />
+    <None Remove="Resources\Checked.png" />
+    <None Remove="Resources\Dummy.png" />
+    <None Remove="Resources\DummyLeer.png" />
+    <None Remove="Resources\dwg.png" />
+    <None Remove="Resources\dwgGrau.png" />
+    <None Remove="Resources\DWGmulti.png" />
+    <None Remove="Resources\Error.png" />
+    <None Remove="Resources\Explorer.ico" />
+    <None Remove="Resources\Explorer.png" />
+    <None Remove="Resources\Folder.png" />
+    <None Remove="Resources\Fragezeichen.png" />
+    <None Remove="Resources\idw.png" />
+    <None Remove="Resources\idwGrau.png" />
+    <None Remove="Resources\IDWmulti.png" />
+    <None Remove="Resources\Info.png" />
+    <None Remove="Resources\iPart.png" />
+    <None Remove="Resources\iPartFactory.png" />
+    <None Remove="Resources\Kaufteil.png" />
+    <None Remove="Resources\KaufteilX.png" />
+    <None Remove="Resources\Kopieren.png" />
+    <None Remove="Resources\KopieWiederverwenden.png" />
+    <None Remove="Resources\NeuerOrdner.png" />
+    <None Remove="Resources\OK.png" />
+    <None Remove="Resources\Phantom.png" />
+    <None Remove="Resources\Recycle.png" />
+    <None Remove="Resources\SchweissBaugruppe.png" />
+    <None Remove="Resources\Separieren.png" />
+    <None Remove="Resources\SeparierenKonflikt.png" />
+    <None Remove="Resources\Unchecked.png" />
+    <None Remove="Resources\Wait.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\Achtung.png" />
+    <EmbeddedResource Include="Resources\Baugruppe.png" />
+    <EmbeddedResource Include="Resources\Bauteil.png" />
+    <EmbeddedResource Include="Resources\BGkopieren.ico" />
+    <EmbeddedResource Include="Resources\Bibliothek.png" />
+    <EmbeddedResource Include="Resources\Blech.png" />
+    <EmbeddedResource Include="Resources\CCTeil.png" />
+    <EmbeddedResource Include="Resources\Checked.png" />
+    <EmbeddedResource Include="Resources\Dummy.png" />
+    <EmbeddedResource Include="Resources\DummyLeer.png" />
+    <EmbeddedResource Include="Resources\dwg.png" />
+    <EmbeddedResource Include="Resources\dwgGrau.png" />
+    <EmbeddedResource Include="Resources\DWGmulti.png" />
+    <EmbeddedResource Include="Resources\Error.png" />
+    <EmbeddedResource Include="Resources\Explorer.ico" />
+    <EmbeddedResource Include="Resources\Explorer.png" />
+    <EmbeddedResource Include="Resources\Folder.png" />
+    <EmbeddedResource Include="Resources\Fragezeichen.png" />
+    <EmbeddedResource Include="Resources\idw.png" />
+    <EmbeddedResource Include="Resources\idwGrau.png" />
+    <EmbeddedResource Include="Resources\IDWmulti.png" />
+    <EmbeddedResource Include="Resources\Info.png" />
+    <EmbeddedResource Include="Resources\iPart.png" />
+    <EmbeddedResource Include="Resources\iPartFactory.png" />
+    <EmbeddedResource Include="Resources\Kaufteil.png" />
+    <EmbeddedResource Include="Resources\KaufteilX.png" />
+    <EmbeddedResource Include="Resources\Kopieren.png" />
+    <EmbeddedResource Include="Resources\KopieWiederverwenden.png" />
+    <EmbeddedResource Include="Resources\NeuerOrdner.png" />
+    <EmbeddedResource Include="Resources\OK.png" />
+    <EmbeddedResource Include="Resources\Phantom.png" />
+    <EmbeddedResource Include="Resources\Recycle.png" />
+    <EmbeddedResource Include="Resources\SchweissBaugruppe.png" />
+    <EmbeddedResource Include="Resources\Separieren.png" />
+    <EmbeddedResource Include="Resources\SeparierenKonflikt.png" />
+    <EmbeddedResource Include="Resources\Unchecked.png" />
+    <EmbeddedResource Include="Resources\Wait.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AlphaOmega.ObjectListView" Version="2.9.10" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Utilities\Utilities.vbproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Autodesk.Inventor.Interop">
+      <HintPath>..\..\_allgemein\Inventor2026\Autodesk.Inventor.Interop.dll</HintPath>
+    </Reference>
+    <Reference Include="stdole">
+      <HintPath>..\..\_allgemein\Inventor2026\stdole.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>
